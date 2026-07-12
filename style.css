@@ -1,0 +1,505 @@
+/* ===========================
+   GOOGLE FONT & RESET
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #4F46E5;
+    --secondary: #8B5CF6;
+    --success: #22C55E;
+    --danger: #EF4444;
+    --background: #F8FAFC;
+    --card: #ffffff;
+    --text: #1F2937;
+    --text-light: #6B7280;
+    --border: #E5E7EB;
+    --shadow: 0 10px 25px rgba(0,0,0,0.08);
+    --transition: .3s ease;
+}
+
+body.dark {
+    --background: #111827;
+    --card: #1F2937;
+    --text: #F9FAFB;
+    --text-light: #D1D5DB;
+    --border: #374151;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--background);
+    color: var(--text);
+    transition: var(--transition);
+    min-height: 100vh;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: var(--card);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i {
+    font-size: 30px;
+    color: var(--primary);
+}
+
+.logo h2 {
+    font-size: 28px;
+    color: var(--primary);
+}
+
+#themeToggle {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 18px;
+}
+
+#themeToggle:hover {
+    background: var(--secondary);
+    transform: rotate(20deg);
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 18px;
+    color: var(--primary);
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+/* ===========================
+   STATISTICS
+=========================== */
+
+.stats {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: var(--text-light);
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.card span {
+    display: block;
+    font-size: 38px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* ===========================
+   TASK FORM
+=========================== */
+
+.task-form {
+    width: 85%;
+    margin: auto;
+    background: var(--card);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 40px;
+}
+
+.task-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--primary);
+}
+
+#taskForm {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#taskInput {
+    flex: 3;
+    min-width: 250px;
+}
+
+#taskDate {
+    flex: 1;
+    min-width: 170px;
+}
+
+#taskInput,
+#taskDate {
+    padding: 14px 18px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    background: var(--background);
+    color: var(--text);
+    transition: var(--transition);
+}
+
+#taskInput:focus,
+#taskDate:focus {
+    border-color: var(--primary);
+}
+
+#taskForm button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+#taskForm button:hover {
+    background: var(--secondary);
+    transform: scale(1.05);
+}
+
+#taskForm button i {
+    margin-right: 8px;
+}
+/* ===========================
+   SEARCH & FILTER CONTROLS
+=========================== */
+
+.controls {
+    width: 85%;
+    margin: 0 auto 40px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.controls input,
+.controls select {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px 18px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--card);
+    color: var(--text);
+    font-size: 15px;
+    outline: none;
+    transition: var(--transition);
+}
+
+.controls input:focus,
+.controls select:focus {
+    border-color: var(--primary);
+}
+
+/* ===========================
+   TASK LIST
+=========================== */
+
+main {
+    width: 85%;
+    margin: auto;
+    margin-bottom: 60px;
+}
+
+#taskList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ===========================
+   TASK CARD
+=========================== */
+
+.task {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: var(--transition);
+    animation: fadeIn .4s ease;
+}
+
+.task:hover {
+    transform: translateY(-4px);
+}
+
+.task-info {
+    flex: 1;
+}
+
+.task-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: var(--text);
+    word-break: break-word;
+}
+
+.task-info p {
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.completed h3 {
+    text-decoration: line-through;
+    opacity: .7;
+}
+
+/* ===========================
+   TASK BUTTONS
+=========================== */
+
+.task-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.task-actions button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: var(--transition);
+}
+
+.complete-btn {
+    background: var(--success);
+}
+
+.edit-btn {
+    background: var(--secondary);
+}
+
+.delete-btn {
+    background: var(--danger);
+}
+
+.task-actions button:hover {
+    transform: scale(1.1);
+}
+
+/* ===========================
+   EMPTY STATE
+=========================== */
+
+#emptyState {
+    text-align: center;
+    margin-top: 60px;
+    color: var(--text-light);
+}
+
+#emptyState i {
+    font-size: 70px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+#emptyState h2 {
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+#emptyState p {
+    font-size: 16px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--card);
+    box-shadow: 0 -2px 10px rgba(0,0,0,.05);
+    color: var(--text-light);
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:992px){
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+    padding:15px 5%;
+}
+
+.hero{
+    padding:50px 20px;
+}
+
+.hero h1{
+    font-size:30px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.stats{
+    grid-template-columns:1fr;
+    width:90%;
+}
+
+.task-form,
+.controls,
+main{
+    width:90%;
+}
+
+.task{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.task-actions{
+    width:100%;
+    justify-content:flex-end;
+}
+
+#taskForm{
+    flex-direction:column;
+}
+
+#taskForm button{
+    width:100%;
+}
+
+}
+
+@media(max-width:480px){
+
+.logo h2{
+    font-size:22px;
+}
+
+.logo i{
+    font-size:24px;
+}
+
+.hero h1{
+    font-size:26px;
+}
+
+.card span{
+    font-size:32px;
+}
+
+.controls input,
+.controls select{
+    min-width:100%;
+}
+
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes fadeIn{
+
+from{
+    opacity:0;
+    transform:translateY(15px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+button,
+input,
+select,
+.task,
+.card{
+    transition:all .3s ease;
+}

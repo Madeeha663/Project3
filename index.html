@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Smart Task Manager</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-list-check"></i>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h1>Organize Your Day, One Task at a Time</h1>
+
+        <p>
+            Stay productive with TaskFlow. Add, edit,
+            search, filter and manage your daily tasks
+            with ease.
+        </p>
+
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="stats">
+
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <span id="totalTasks">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Completed</h3>
+            <span id="completedTasks">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <span id="pendingTasks">0</span>
+        </div>
+
+    </section>
+
+    <!-- ================= ADD TASK ================= -->
+
+    <section class="task-form">
+
+        <h2>Add New Task</h2>
+
+        <form id="taskForm">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+                required
+            >
+
+            <input
+                type="date"
+                id="taskDate"
+            >
+
+            <button type="submit">
+                <i class="fa-solid fa-plus"></i>
+                Add Task
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= SEARCH & FILTER ================= -->
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search tasks..."
+        >
+
+        <select id="filterTasks">
+
+            <option value="all">All Tasks</option>
+
+            <option value="completed">
+                Completed
+            </option>
+
+            <option value="pending">
+                Pending
+            </option>
+
+        </select>
+
+        <select id="sortTasks">
+
+            <option value="newest">
+                Newest First
+            </option>
+
+            <option value="oldest">
+                Oldest First
+            </option>
+
+            <option value="az">
+                A-Z
+            </option>
+
+        </select>
+
+    </section>
+
+    <!-- ================= TASK LIST ================= -->
+
+    <main>
+
+        <div id="taskList">
+
+            <!-- Tasks will appear here dynamically -->
+
+        </div>
+
+        <div id="emptyState">
+
+            <i class="fa-solid fa-clipboard-list"></i>
+
+            <h2>No Tasks Yet</h2>
+
+            <p>
+                Add your first task to start managing
+                your day.
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 TaskFlow | DecodeLabs Frontend Project 3
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
